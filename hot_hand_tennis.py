@@ -9,7 +9,7 @@ Pipeline
   4. simulation study: Miller-Sanjurjo bias, Type I error, power / Type II error, MDE
   5. bootstrap CIs (resampling whole matches): men vs women, surfaces
 
-Usage
+Usagehhyu
   python hot_hand_tennis.py --download --data-dir tmcp_data       # fetch data once
   python hot_hand_tennis.py --data-dir tmcp_data --out results    # full run
   python hot_hand_tennis.py --synthetic 400 --B 300 --quick        # self-test, no data needed
