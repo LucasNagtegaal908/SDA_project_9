@@ -20,6 +20,12 @@ Section 8 compares independent points with a common win probability (IID), shuff
 
 Excess falls **2.42 → 1.45 → 0.21 percentage points**. The total reduction is **2.20 pp** (95% CI **2.15–2.26**, one-sided **p = 0.0001**), supporting H₁₁ for these references. The bootstrap uses count-based approximations to mean shuffled D. This is a comparison of statistical models, not proof of a psychological hot hand.
 
+## Sub-question 2: men vs. women
+
+`bootstrap_gender.ipynb` estimates the excess probability of repeating the previous point winner, relative to an independent-points model, separately for men and women. It resamples whole matches to calculate confidence intervals for the difference (men minus women) and checks the result with a permutation test of gender labels.
+
+The estimated effect was **0.42 percentage points for men** and **0.19 percentage points for women**. The difference was **0.22 pp** (95% bootstrap CI **0.06–0.39 pp**, two-sided bootstrap **p = 0.0062**; gender-label permutation **p = 0.0070**). At **α = 0.05**, H₀₂ is rejected; in this sample, the estimated effect was higher in men.
+
 ## Sub-question 3: preceding winning-streak length
 
 Section 10 of `permutation_test.ipynb` tests whether the probability that the current streaking player wins the next point increases with the exact preceding streak length. Streaks continue across game and server changes and reset at match boundaries or point-number gaps. The one-sided shuffle test keeps each point’s server fixed and shuffles `server_won` within match/server groups; it compares the observed trend slope with 1,000 shuffled slopes.
